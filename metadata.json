@@ -1,0 +1,6 @@
+{
+  "name": "Signal",
+  "description": "A dashboard and code companion for integrating local llama.cpp GGUF model streaming and Metal GPU offloading in SwiftUI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
